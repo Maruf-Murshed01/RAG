@@ -1,0 +1,9 @@
+Welcome to the RAG learning project.
+
+This file is sample knowledge for phase 1. Ingest reads every .txt and .md file
+under the docs folder and splits them into chunks you can inspect in the terminal.
+
+The ingest command does not call any API yet. It only reports how many chunks were
+created and prints the first chunk so you can verify splitting looks reasonable.
+
+If you change these files, run ingest again to see updated chunk counts.
